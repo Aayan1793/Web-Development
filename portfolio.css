@@ -1,0 +1,134 @@
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 72px;
+}
+
+body {
+    padding-top: 56px;
+    background-color: white;
+    color: #333;
+    font-family: 'Montserrat', Arial, sans-serif;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, .navbar-brand {
+    font-weight: bold;
+}
+
+h1 {
+    font-size: 48px;
+    line-height: 55px;
+}
+
+.label {
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #666;
+}
+
+.hl {
+    box-shadow: inset 0 -12px #ff5a43;
+}
+
+.rule {
+    border-top: 1px solid #d8dde6;
+}
+
+.navbar {
+    background-color: white;
+    border-bottom: 1px solid #d8dde6;
+}
+
+.navbar-light .navbar-brand,
+.navbar-light .bavbar-nav .nav-link {
+    color: rgb(252, 6, 6);
+    font-size: 14px;
+    font-weight:bold;
+}
+
+.navbar-light .navbar-nav .nav-link.active {
+    box-shadow: inset 0 -3px #ff5a43;
+}
+
+.btn {
+    border-radius: 8px;
+    font-weight: bold;
+    padding: 10px 28px;
+}
+
+.btn-primary {
+    background-color: #ff5a43;
+    border-color: #ff5a43;
+    color: black;
+}
+
+.btn-primary:hover {
+    background-color: #e04535;
+    border-color: #e04535;
+}
+
+.btn-outline-primary {
+    background-color: white;
+    border-color: #ff5a43;
+    color: #ff5a43;
+}
+
+.btn-outline-primary:hover {
+    background-color: #ffaded;
+    color: #ff5a43;
+}
+
+header {
+    background-color: #fff6f5;
+}
+
+footer {
+    border-top: 1px solid #d8dde6;
+    color: #666;
+}
+
+.big {
+    font-size: 24px;
+    line-height: 36px;
+}
+
+.project img {
+    border: 1px solid #d8dde6;
+    border-radius: 8px;
+}
+
+.project:hover img {
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12)
+}
+
+.project p {
+    color: #666;
+}
+
+.project .label {
+    padding-left: 8px;
+    border-left: 4px solid #ff5a43;
+}
+
+.timeline li {
+    padding: 0 0 24px 24px;
+    border-left: 4px solid #ff5a43;
+}
+
+.timeline li:nth-child(2) {
+    border-color: #1f95f2;
+}
+
+.timeline li:nth-child(3) {
+    border-color: #4aaf50;
+}
+
+.timeline li:nth-child(4) {
+    border-color: #febf05;
+}
+
+.timeline p {
+    margin : 0;
+    color: #666;
+}
